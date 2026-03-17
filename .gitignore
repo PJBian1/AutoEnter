@@ -1,0 +1,7 @@
+# Build output
+AutoEnter.app/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
